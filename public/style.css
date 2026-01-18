@@ -1,0 +1,30 @@
+.background-img {
+
+    background-image: url(./katie-smith-uQs1802D0CQ-unsplash.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.custom-title {
+
+    color: rgb(70, 168, 0);
+    text-shadow: 1px 1px rgb(112, 112, 112), -1px 1px rgb(112, 112, 112), 1px -1px rgb(112, 112, 112), -1px -1px rgb(112, 112, 112);
+    font-size: 70px;
+}
+
+.custom-title-chef {
+
+    color: rgb(70, 168, 0);
+    text-shadow: 1px 1px rgb(112, 112, 112), -1px 1px rgb(112, 112, 112), 1px -1px rgb(112, 112, 112), -1px -1px rgb(112, 112, 112);
+    font-size: 40px;
+}
+
+.custom-navbar {
+
+    background-color: rgb(70, 168, 0) ;
+}
+
+.custom-logo-icon {
+    height: 30px;
+    padding-bottom: 3px;
+}
