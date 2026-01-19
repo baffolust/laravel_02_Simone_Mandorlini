@@ -12,3 +12,5 @@ Route::get('/about-us', [ChefsController::class, 'aboutUs'])->name('chefs');
 
 
 Route::get('/receipts', [ReceiptsController::class, 'receiptsList'])->name('receipts');
+
+Route::get('/receipts/{nome}', [ReceiptsController::class, 'receiptDetail'])->name('receipt.detail');

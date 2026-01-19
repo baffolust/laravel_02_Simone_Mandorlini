@@ -28,3 +28,8 @@
     height: 30px;
     padding-bottom: 3px;
 }
+
+.custom-text-receipt {
+    color: antiquewhite;
+    height: 100px;
+}

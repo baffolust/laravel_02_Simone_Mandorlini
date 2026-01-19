@@ -35,7 +35,7 @@
                         <a class="nav-link" href="{{ route('chefs') }}"">Chefs</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Ricette</a>
+                        <a class="nav-link" href="{{ route('receipts') }}">Ricette</a>
                     </li>
                 </ul>
 

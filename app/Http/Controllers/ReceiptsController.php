@@ -50,4 +50,14 @@ class ReceiptsController extends Controller
 
         return view('/Receipts.receipts', ['receipts' => $this->arrayReceipts]);
     }
+
+    public function receiptDetail($name){
+
+        foreach($this->arrayReceipts as $receipt){
+            if($name == $receipt['nome']){
+                return view('Receipts.receipt-detail', ['receiptDetail'=>$receipt]);
+            }
+        }
+
+    }
 }

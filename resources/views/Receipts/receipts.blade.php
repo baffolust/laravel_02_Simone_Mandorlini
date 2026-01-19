@@ -35,7 +35,7 @@
                         <a class="nav-link" href="{{ route('chefs') }}"">Chefs</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Ricette</a>
+                        <a class="nav-link" href="{{ route('receipts') }}">Ricette</a>
                     </li>
                 </ul>
 
@@ -63,7 +63,7 @@
                                 </div>
                                 <div class="col-md-8">
                                     <div class="card-body">
-                                        <h5 class="card-title"> {{$receipt['nome']}} </h5>
+                                        <a class="card-title "href="{{route('receipt.detail', $receipt['nome'])}}"> {{$receipt['nome']}} </a>
                                         <p class="card-text"><small class="text-body-secondary">{{$receipt['tipo-piatto']}} </small></p>
                                         <p class="card-text">{{$receipt['descrizione']}} 
                                         </p>
